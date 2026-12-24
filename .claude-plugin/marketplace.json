@@ -1,0 +1,6 @@
+{
+  "name": "chat-colors",
+  "owner": { "name": "Phil" },
+  "description": "Color dots for your chats in the Claude desktop app sidebar",
+  "plugins": [{ "name": "chat-colors", "source": "./" }]
+}

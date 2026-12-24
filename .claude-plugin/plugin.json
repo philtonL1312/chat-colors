@@ -1,0 +1,9 @@
+{
+  "name": "chat-colors",
+  "version": "1.0.0",
+  "description": "Color dots for your chats in the Claude desktop app sidebar: type /chat-color red",
+  "author": { "name": "Phil" },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["sidebar", "color", "organize", "desktop"]
+}
